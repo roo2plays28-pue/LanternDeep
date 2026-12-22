@@ -2,7 +2,7 @@
 # LanternDeep
 # LanternDeep
 # THE LANTERNDEEP FOLDER IS THE NEW ONE SRRY IDK HOW TO COMMIT MORE NEW CHANGES ME DUMB DUMB
-#Playing with Freinds
+#Playing with Freinds now avalible
 
 #Same Wi-Fi: they run JOIN.bat and type the host's IPv4 address, which HOST.bat prints.
 #Over the internet: I suggest you all install Tailscale and join the same private network. They then use the host's Tailscale address. Don't open the port on your #router, because there's no password yet.
